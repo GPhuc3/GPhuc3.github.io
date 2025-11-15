@@ -1,0 +1,86 @@
+#cá_hề{
+    left: 300px; top: 250px;
+    position: absolute;
+}
+#cá_vàng{
+    left: 100px; top: 40px;
+    position: absolute;
+}
+#cá_a{
+    left: 1500px; top: 550px;
+    position: absolute;
+}
+#cá_b{
+    left: 850px; top: 400px;
+    position: absolute;
+}
+#cá_c{
+    left: 1650px; top: 100px;
+    position: absolute;
+}
+
+#cá_hề {
+    position: absolute;
+    left: 300px; top: 500px;
+    animation: swim1 15s infinite linear;
+}
+
+@keyframes swim1 {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(800px); }
+}
+
+#cá_vàng {
+    position: absolute;
+    left: 100px; 
+    top: 40px;
+    animation: swim2 10s infinite ease-in-out;
+}
+
+@keyframes swim2 {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(600px); }
+}
+#cá_a {
+    position: absolute;
+    left: 150px;
+    top: 300px;
+    animation: swimA 7s infinite ease-in-out;
+}
+
+@keyframes swimA {
+    0% { transform: translate(0, 0); }
+    50% { transform: translate(200px, -150px); }
+    100% { transform: translate(0, 0); }
+}
+
+#cá_b {
+    position: absolute;
+    left: 1500px;
+    top: 500px;
+    animation: swimB 10s infinite linear;
+}
+
+@keyframes swimB {
+    0% { transform: translate(0, 0); }
+    25% { transform: translate(120px, -60px); }
+    50% { transform: translate(240px, 0px); }
+    75% { transform: translate(120px, 60px); }
+    100% { transform: translate(0, 0); }
+}
+
+#cá_c {
+    position: absolute;
+    left: 1000px;
+    top: 200px;
+    animation: swimC 12s infinite ease-in-out;
+}
+
+@keyframes swimC {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(80px) rotate(5deg); }
+    40% { transform: translateX(160px) rotate(-5deg); }
+    60% { transform: translateX(240px) rotate(5deg); }
+    80% { transform: translateX(320px) rotate(-5deg); }
+    100% { transform: translateX(400px); }
+}
